@@ -3,7 +3,7 @@ import type { ThemeManifest } from "@venore/theme-sdk";
 export const academyManifest: ThemeManifest = {
   key: "academy",
   name: "Aprenda Música",
-  version: "0.1.0",
+  version: "1.1.5",
   themeContractVersion: "7.0.0",
   // mode "text": pedido desta sessão — "não vou utilizar .svg, vamos utilizar aquele brand ali"
   // (o ícone + nome do preview). components/BrandMark.tsx é quem realmente desenha a marca (ícone
